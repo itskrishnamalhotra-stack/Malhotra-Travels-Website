@@ -17,8 +17,12 @@ A responsive flight enquiry website designed to help visitors share their route 
 
 Next.js 14, React, TypeScript, CSS, Firebase Hosting.
 
+## Selected implementation
+
+The [implementation folder](implementation/) contains the enquiry form, contact page, URL prefill and contact configuration I developed for the site. These files show the request flow; this repository is not a standalone copy of the entire production application.
+
 ## Experience
 
 The site is an enquiry flow. It does not show live fares, take payments, or book tickets. The visitor completes the request in WhatsApp or their email app.
 
-This repository presents the finished website and its case study. Review the live site to explore the interaction.
+Review the live site to explore the finished interaction.
